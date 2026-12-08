@@ -176,7 +176,7 @@ defmodule A4wordWeb.PageController do
         title: "PhD Computer Science",
         year: 2010,
         summary:
-          "Ottawa-Carleton Institute for Computer Science (OCICS) focussed on software modeling with the Umple language. Nominated for Governor Generals Medal."
+          "Ottawa-Carleton Institute for Computer Science (OCICS) focussed on software modeling with the Umple language. Nominated for the Governor General's Gold Medal."
       },
       %{
         title: "Masters Computer Science",
